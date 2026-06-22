@@ -1,0 +1,11 @@
+Shape demo
+Rectangle has area 15.00
+Circle has area 19.63
+
+Person demo
+Hello, I'm Aisha and I'm 28 years old.
+Hello, I'm Bilal and I'm 22 years old. My student ID is S1023.
+
+Polymorphism demo
+Rectangle area => 15.00
+Circle area => 19.63
